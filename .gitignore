@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+backend/neha/Lib/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Replit or system files
+.replit
+.DS_Store
